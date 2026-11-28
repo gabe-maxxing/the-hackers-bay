@@ -1,6 +1,6 @@
 # The Hackers Bay
 
-![Captain Squawk and The Black Commit beside the Boat Hackathon credit](public/hackersbay/art/og-boat-hackathon-credit.jpg)
+![Captain Squawk and The Black Commit beside the Boat Hackathon credit](https://corvus.gent/assets/site/og-boat-hackathon-credit-5lytbdlp.jpg)
 
 **Luma is sinking. The Hackers Bay is coming.**
 
